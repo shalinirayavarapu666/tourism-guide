@@ -1,0 +1,29 @@
+import "./App.css";
+import PlaceCard from "./placecard";
+
+function App() {
+  return (
+    <>
+      <header>
+        <nav>
+          <h2>ExploreWorld</h2>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Destinations</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <h1>Discover Amazing Places</h1>
+        <p>Find the best tourist destinations around the world.</p>
+
+        <PlaceCard />
+      </main>
+    </>
+  );
+}
+
+export default App;
